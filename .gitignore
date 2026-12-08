@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+data/news_cache.json
+data/market_history.json
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Internal work data - never publish
+migration_records*.json
+org_ids.csv
